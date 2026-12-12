@@ -115,12 +115,10 @@ h3.sub{margin:56px 0 0;font-size:24px}
 
 /* about */
 .about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
-.photo{aspect-ratio:4/5;border-radius:20px;background:repeating-linear-gradient(135deg,var(--alt) 0 14px,transparent 14px 28px),var(--alt);border:2px dashed var(--line);display:grid;place-items:center;text-align:center;padding:24px;color:var(--soft)}
-.photo svg{width:72px;height:72px;margin:0 auto 12px;display:block}
-.photo b{display:block;color:var(--head);font-family:Manrope,sans-serif;font-size:18px}
+.photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:20px;background:var(--alt)}
 .sig{font:800 22px Manrope,sans-serif;color:var(--head);margin:24px 0 2px}
 .role{color:var(--gold);font:600 15px Manrope,sans-serif}
-@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}.photo{aspect-ratio:16/10;max-width:520px}}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}.photo{max-width:460px}}
 
 /* testimonials */
 .voices{background:var(--noche);color:#fff}
@@ -332,13 +330,7 @@ footer .brand b{font-size:18px}
 
 <section class="about" id="about">
   <div class="wrap">
-    <div class="photo" role="img" aria-label="Photo placeholder">
-      <div>
-        <svg viewBox="0 0 72 72" aria-hidden="true"><rect x="6" y="14" width="60" height="44" rx="8" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="36" cy="36" r="11" fill="none" stroke="currentColor" stroke-width="3"/><rect x="24" y="8" width="24" height="8" rx="3" fill="currentColor"/></svg>
-        <b><span lang="en">Jose's photo goes here</span><span lang="es">Aquí va la foto de Jose</span></b>
-        <span lang="en">Headshot or still from his first video</span><span lang="es">Foto de perfil o imagen de su primer video</span>
-      </div>
-    </div>
+    <img class="photo" src="img/jose.jpg" width="960" height="1200" alt="Jose Rivera, founder of Maranatha Credit, at his desk" loading="lazy">
     <div>
       <h2><span lang="en">Straight talk about your credit</span><span lang="es">Hablemos claro de tu crédito</span></h2>
       <p class="lead"><span lang="en">I'm Jose Rivera, founder of Maranatha Credit, based in Kissimmee and working with people across Florida.</span><span lang="es">Soy Jose Rivera, fundador de Maranatha Credit. Estoy en Kissimmee y trabajo con personas en todo Florida.</span></p>
