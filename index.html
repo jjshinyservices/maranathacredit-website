@@ -464,6 +464,10 @@ footer .brand b{font-size:18px}
     root.dataset.lang = l; root.lang = l;
     en.setAttribute('aria-pressed', l === 'en'); es.setAttribute('aria-pressed', l === 'es');
     for (const o of document.querySelectorAll('option[data-en]')) o.textContent = o.dataset[l];
+    const cal = 'https://api.leadconnectorhq.com/widget/booking/' + (l === 'es' ? 'FEZLg7cUqdqC1YvZHSgO' : 'a2h10kQaWPCuJS79RCJ7');
+    const fr = document.querySelector('.calbox iframe');
+    if (fr && fr.src !== cal) fr.src = cal;
+    for (const x of document.querySelectorAll('.calalt a')) x.href = cal;
     try { localStorage.setItem('mc-lang', l); } catch (e) {}
   };
   en.addEventListener('click', () => setLang('en'));
