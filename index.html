@@ -65,9 +65,13 @@ header .btn{min-height:44px;padding:0 18px;font-size:15px}
 @media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .copy{padding-bottom:8px}}
 
 /* goals */
-.goals{background:var(--prof);color:#fff;padding:28px 0}
-.goals .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
-.goals strong{font:800 16px Manrope,sans-serif;margin-right:8px}
+.goals{background:var(--prof);color:#fff;padding:clamp(32px,5vw,56px) 0}
+.goals .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center}
+.gimg,.pimg{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:18px}
+.gchips{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px}
+.gchips strong{flex-basis:100%;font:800 clamp(22px,2.6vw,30px)/1.15 Manrope,sans-serif;margin:0 0 8px}
+.phead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:860px){.goals .wrap,.phead{grid-template-columns:minmax(0,1fr)}}
 .chip{border:1px solid #ffffff38;border-radius:999px;padding:8px 16px;font-size:15px}
 
 /* process */
@@ -257,6 +261,8 @@ footer .brand b{font-size:18px}
 
 <div class="goals">
   <div class="wrap">
+    <img class="gimg" src="img/keys.jpg" width="1600" height="900" alt="A hand holding house and car keys in front of a Florida home" loading="lazy">
+    <div class="gchips">
     <strong><span lang="en">Working toward:</span><span lang="es">Trabajamos hacia:</span></strong>
     <span class="chip"><span lang="en">Credit card approval</span><span lang="es">Aprobación de tarjetas</span></span>
     <span class="chip"><span lang="en">Buying a car</span><span lang="es">Comprar un carro</span></span>
@@ -264,12 +270,17 @@ footer .brand b{font-size:18px}
     <span class="chip"><span lang="en">Renting an apartment</span><span lang="es">Rentar un apartamento</span></span>
     <span class="chip"><span lang="en">Staying on top of your credit</span><span lang="es">Mantener tu crédito al día</span></span>
   </div>
+  </div>
 </div>
 
 <section id="process">
   <div class="wrap">
+    <div class="phead"><div>
     <h2><span lang="en">How it works</span><span lang="es">Cómo funciona</span></h2>
     <p class="lead"><span lang="en">Your credit gets worked in rounds. Each round covers up to 5 items per bureau, and every round follows the same order.</span><span lang="es">Tu crédito se trabaja por rondas. Cada ronda cubre hasta 5 cuentas por buró, y todas siguen el mismo orden.</span></p>
+    </div>
+    <img class="pimg" src="img/letters.jpg" width="1500" height="844" alt="Hands sealing a dispute letter in an envelope at a desk, next to a certified mail slip" loading="lazy">
+    </div>
     <ol class="start">
       <li><b><span lang="en">Free consultation</span><span lang="es">Consulta gratis</span></b><span lang="en">We talk about your goal and what's on your reports, in English or Spanish.</span><span lang="es">Hablamos de tu meta y de lo que hay en tus reportes, en inglés o en español.</span></li>
       <li><b><span lang="en">Written agreement</span><span lang="es">Contrato por escrito</span></b><span lang="en">You get a written contract, with 3 days to cancel.</span><span lang="es">Recibes un contrato por escrito, con 3 días para cancelar.</span></li>
