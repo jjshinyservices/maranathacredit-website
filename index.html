@@ -154,6 +154,10 @@ details p{color:var(--soft);padding-bottom:8px}
 .way svg{width:26px;height:26px;flex:none;color:var(--oro)}
 .way small{display:block;color:#AFC0D0;font-size:13px}
 .way b{font-family:Manrope,sans-serif;font-size:17px;overflow-wrap:anywhere}
+.way.phone{flex-wrap:wrap}.way.phone:hover{background:#ffffff12}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}
+.acts a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;background:var(--oro);color:var(--noche);font:700 14px Manrope,sans-serif;text-decoration:none}
+.acts a:hover{background:#F2C26A}
 form{background:#fff;color:var(--tinta);border-radius:20px;padding:clamp(22px,3vw,36px);display:grid;gap:16px;align-self:start}
 form h3{color:var(--noche);font-size:24px;margin:0}
 label{display:grid;gap:6px;font:600 14px Inter,sans-serif;color:#3B4652}
@@ -395,8 +399,7 @@ footer .brand b{font-size:18px}
       <p class="lead"><span lang="en">Tell me a little about your goal and we'll set up a time to talk. Or reach me directly.</span><span lang="es">Cuéntame un poco sobre tu meta y buscamos un momento para hablar. O contáctame directamente.</span></p>
       <img class="cimg" src="img/call.jpg" width="720" height="480" alt="A video call consultation on a phone" loading="lazy">
       <div class="ways">
-        <a class="way" href="https://wa.me/16894076703" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg><span><small>WhatsApp</small><b>(689) 407-6703</b></span></a>
-        <a class="way" href="tel:+16894076703"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span><small><span lang="en">Call or text</span><span lang="es">Llama o escribe</span></small><b>(689) 407-6703</b></span></a>
+        <div class="way phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span><small><span lang="en">WhatsApp, call or text</span><span lang="es">WhatsApp, llamada o texto</span></small><b>(689) 407-6703</b></span><span class="acts"><a href="https://wa.me/16894076703" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+16894076703"><span lang="en">Call</span><span lang="es">Llamar</span></a><a href="sms:+16894076703"><span lang="en">Text</span><span lang="es">Texto</span></a></span></div>
         <a class="way" href="mailto:maranathataxcredit@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span><small>Email</small><b>maranathataxcredit@gmail.com</b></span></a>
         <a class="way" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span><small><span lang="en">DM on Instagram</span><span lang="es">Escríbeme en Instagram</span></small><b>[Instagram handle]</b></span></a>
       </div>
